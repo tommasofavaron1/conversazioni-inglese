@@ -1,0 +1,15 @@
+# English Speaking Log (6-Minute Podcast Practice)
+
+Archivio delle sessioni di speaking in inglese con ChatGPT Voice Mode + BBC 6 Minute English per monitorare i progressi nel tempo verso il livello **B2 solido**.
+
+## Storico Progressi
+
+| Data | Episodio | Stima ChatGPT | Stima Realistica | Errori principali emersi | File |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | How can we enjoy the winter months? | *Interrotta* | B1 | 3ª persona `-s` (`behavior change`, `what they does`), `more good at handle`, `I'm usually live` | [2026-12-22_winter.md](sessions/2026-12-22_winter.md) |
+| 2026-12-23 | What should you eat for a better night's sleep? | B1+ / approaching B2 | B1 (B1+ in argumentation) | 3ª persona / uncountable (`podcast point out`, `research that point`, `diet have`), `I'm not fully agree`, `before go to sleep`, `this is some proof` | [2026-12-23_sleep-and-diet.md](sessions/2026-12-23_sleep-and-diet.md) |
+
+## Struttura
+
+- `prompts/` — Versione aggiornata del prompt da usare in ChatGPT (`prompt-v6.md`).
+- `sessions/` — Trascrizioni delle sessioni con i relativi report e note.
