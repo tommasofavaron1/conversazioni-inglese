@@ -8,6 +8,7 @@ Archivio delle sessioni di speaking in inglese con ChatGPT Voice Mode + BBC 6 Mi
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-22 | How can we enjoy the winter months? | *Interrotta* | B1 | 3ª persona `-s` (`behavior change`, `what they does`), `more good at handle`, `I'm usually live` | [2026-12-22_winter.md](sessions/2026-12-22_winter.md) |
 | 2026-12-23 | What should you eat for a better night's sleep? | B1+ / approaching B2 | B1 (B1+ in argumentation) | 3ª persona / uncountable (`podcast point out`, `research that point`, `diet have`), `I'm not fully agree`, `before go to sleep`, `this is some proof` | [2026-12-23_sleep-and-diet.md](sessions/2026-12-23_sleep-and-diet.md) |
+| 2026-12-23 | Is This the End of British Drinking Culture? | B1+ (provvisoria) | B1+ | `alcohol consumption decrease`, `spend some good time`, `once a month`, `suggest finding`, `not that important` | [2026-12-23_british-drinking-culture.md](sessions/2026-12-23_british-drinking-culture.md) |
 
 ## Struttura
 
