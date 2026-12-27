@@ -12,6 +12,7 @@ Archivio delle sessioni di speaking in inglese con ChatGPT Voice Mode + BBC 6 Mi
 | 2026-12-24 | Rejection Therapy | B1+ / Emerging B2 | B1+ (B2 in argumentation) | 3ª persona `-s` (`everyone need`, `part have to be`), `had to` per presente generale, `explain him`, `with the time`, `handle rejection` (gerundio) | [2026-12-24_rejection-therapy.md](sessions/2026-12-24_rejection-therapy.md) |
 | 2026-12-25 | Ghosting: Is Ignoring Someone Ever OK? | B1+ avanzato / B2 borderline | B1+ (B2 in argumentation) | 3ª persona `-s` / ausiliari (`he don't`, `this confuse`, `ghost you`), `ask to ChatGPT`, `explain you`, `talking by person`, `scared on` | [2026-12-25_ghosting.md](sessions/2026-12-25_ghosting.md) |
 | 2026-12-26 | What Can We Learn from Different Generations? | B1+ / approaching B2 | B1+ (B2 in argumentation) | 3ª persona `-s` (`they feels`, `a random person say`), `the youngs`, `handling with`, `stopped to contributing`, `expert on`, `for solving` | [2026-12-26_different-generations.md](sessions/2026-12-26_different-generations.md) |
+| 2026-12-27 | Heartbreak | B1+ — approaching B2 | B1+ (B2 in argumentation) | 3ª persona `-s` (`podcast suggest`, `life go on`, `one of the partner feel`), `has completely sense`, `fear to the future`, `our relation`, `give him importance`, `stay by yourself` | [2026-12-27_heartbreak.md](sessions/2026-12-27_heartbreak.md) |
 
 ## Struttura
 
