@@ -14,6 +14,7 @@ Archivio delle sessioni di speaking in inglese con ChatGPT Voice Mode + BBC 6 Mi
 | 2026-12-26 | What Can We Learn from Different Generations? | B1+ / approaching B2 | B1+ (B2 in argumentation) | 3ª persona `-s` (`they feels`, `a random person say`), `the youngs`, `handling with`, `stopped to contributing`, `expert on`, `for solving` | [2026-12-26_different-generations.md](sessions/2026-12-26_different-generations.md) |
 | 2026-12-27 | Heartbreak | B1+ — approaching B2 | B1+ (B2 in argumentation) | 3ª persona `-s` (`podcast suggest`, `life go on`, `one of the partner feel`), `has completely sense`, `fear to the future`, `our relation`, `give him importance`, `stay by yourself` | [2026-12-27_heartbreak.md](sessions/2026-12-27_heartbreak.md) |
 | 2026-12-28 | Why Do People Buy Gold? | B1+ / approaching B2 | B1+ | 3ª persona `-s` (`emit them fail`, `he know`, `moment ... are`), `wallet` per `portfolio`, `related with` (`to`), `all in in`, `where do we left off`, `less losses` | [2026-12-28_why-people-buy-gold.md](sessions/2026-12-28_why-people-buy-gold.md) |
+| 2026-12-29 | Air Conditioning in a Warming World | B1+ / approaching B2 | B1+ | 3ª persona `-s` (`he live`, `the cycle repeat`, `the earth get warmer`, `humankind have`), `there is a lot of hot`, `do me an example`, `invest on`, `related with`, `permit us to don't suffer` | [2026-12-29_air-conditioning-warming-world.md](sessions/2026-12-29_air-conditioning-warming-world.md) |
 
 ## Struttura
 
