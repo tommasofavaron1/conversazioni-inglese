@@ -37,4 +37,6 @@ Quando l'utente incolla una nuova trascrizione di speaking (BBC 6 Minute English
 ## 5. Risposta finale all'utente
 - Rispondi in italiano in modo conciso e pratico:
   - Conferma i file creati/aggiornati (con link cliccabili `file://`) e l'esito del `git push`.
-  - Riassumi la **stima realistica Cambridge**, **cosa è migliorato** rispetto alle sessioni precedenti e i **3–4 errori concreti** su cui puntare nella prossima sessione (e su Anki).
+  - Riassumi la **stima realistica Cambridge**, **cosa è migliorato** rispetto alle sessioni precedenti e i **3–4 errori concreti** su cui puntare nella prossima sessione.
+  - **Filtro Lessico (max 1–2 espressioni ad alta utilità):** estrai solo 1–2 parole o *phrasal verbs* davvero riutilizzabili in tanti contesti diversi (es. `wear off`), ignorando il lessico di nicchia del tema e le frasi troppo da C1 di ChatGPT. Aggiungi 1 breve nota sul perché vale la pena salvarla.
+  - **Flashcard Anki essenziali:** genera solo flashcard mirate per i `[CALCO ITALIANO]`, gli errori ricorrenti e le 1–2 espressioni filtrate (Front: frase italiana pensata; Back: inglese B2 semplice e naturale + nota breve).
