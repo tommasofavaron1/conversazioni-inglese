@@ -17,6 +17,7 @@ Archivio delle sessioni di speaking in inglese con ChatGPT Voice Mode + BBC 6 Mi
 | 2026-12-29 | Air Conditioning in a Warming World | B1+ / approaching B2 | B1+ | 3ª persona `-s` (`he live`, `the cycle repeat`, `the earth get warmer`, `humankind have`), `there is a lot of hot`, `do me an example`, `invest on`, `related with`, `permit us to don't suffer` | [2026-12-29_air-conditioning-warming-world.md](sessions/2026-12-29_air-conditioning-warming-world.md) |
 | 2026-12-30 | Could You Live Without Coffee? | B1+ · Approaching B2 | B1+ | 3ª persona / accordi (`rain that come`, `difficulties ... is`, `price is are`, `more machine`), `working on that industry`, `accept to change`, `give a try to`, `makes us difficult to` | [2026-12-30_could-you-live-without-coffee.md](sessions/2026-12-30_could-you-live-without-coffee.md) |
 | 2026-12-31 | Why Does Alcohol Make Us Anxious? | B1+ / approaching B2 | B1+ | 3ª persona / accordi (`part ... control`, `evidence ... explain`, `alcohol affect`, `people feels`), `regret of/about`, `anxious of`, `take decision`, `do me an example` | [2026-12-31_why-does-alcohol-make-us-anxious.md](sessions/2026-12-31_why-does-alcohol-make-us-anxious.md) |
+| 2027-01-01 | What Makes a Good Gift? | *Interrotta* | B1+ (B2 in argumentation) | Plurali / `-s` (`we are friend`, `two example`, `hide disappointments`), `do a gift` (`give`), `enjoy of`, `polite by`, `in the field of` | [2027-01-01_what-makes-a-good-gift.md](sessions/2027-01-01_what-makes-a-good-gift.md) |
 
 ## Struttura
 
