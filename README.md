@@ -19,6 +19,7 @@ Archivio delle sessioni di speaking in inglese con ChatGPT Voice Mode + BBC 6 Mi
 | 2026-12-31 | Why Does Alcohol Make Us Anxious? | B1+ / approaching B2 | B1+ | 3ª persona / accordi (`part ... control`, `evidence ... explain`, `alcohol affect`, `people feels`), `regret of/about`, `anxious of`, `take decision`, `do me an example` | [2026-12-31_why-does-alcohol-make-us-anxious.md](sessions/2026-12-31_why-does-alcohol-make-us-anxious.md) |
 | 2027-01-01 | What Makes a Good Gift? | *Interrotta* | B1+ (B2 in argumentation) | Plurali / `-s` (`we are friend`, `two example`, `hide disappointments`), `do a gift` (`give`), `enjoy of`, `polite by`, `in the field of` | [2027-01-01_what-makes-a-good-gift.md](sessions/2027-01-01_what-makes-a-good-gift.md) |
 | 2027-01-02 | Managing Stress and Feeling Overwhelmed | B1+ / emerging B2 | B1+ (B2 in argumentation) | 3ª persona / accordi (`reason that lead`, `difficulties that they takes`, `I feels`), `explain me` (`to me`), `cut some time` (`make time`), `during life`, `why you couldn't` | [2027-01-02_managing-stress-and-overwhelm.md](sessions/2027-01-02_managing-stress-and-overwhelm.md) |
+| 2027-01-02 | Managing Stress and Feeling Overwhelmed (Giro 2) | B1+ / approaching B2 | B1+ (Grammar salita a B1+) | Articoli (`the work`, `the life`, `the reading`, `intellectual activity`), `there are ... evidence`, `I thought it` (`so`), `clean yourself` (`wash`), `where do we left off` | [2027-01-02_managing-stress-and-overwhelm-2.md](sessions/2027-01-02_managing-stress-and-overwhelm-2.md) |
 
 ## Struttura
 
